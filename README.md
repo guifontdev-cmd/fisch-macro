@@ -24,7 +24,7 @@ Macro leve de pesca automática para **Roblox Fisch** feito em Python (`mss` + `
 ## Instalação
 
 ```bash
-git clone <url-do-seu-repo>
+git clone https://github.com/guifontdev-cmd/fisch-macro
 cd fisch-macro
 pip install -r requirements.txt
 ```
