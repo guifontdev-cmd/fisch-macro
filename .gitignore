@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+fisch_macro.log
+fisch_debug_shake.png
+*.mp4
+*.webm
