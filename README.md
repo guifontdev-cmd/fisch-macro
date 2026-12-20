@@ -24,7 +24,7 @@ Lightweight auto-fishing macro for **Roblox Fisch** written in Python (`mss` + `
 ## Installation
 
 ```bash
-git clone https://github.com
+git clone https://github.com/guifontdev-cmd/fisch-macro
 cd fisch-macro
 pip install -r requirements.txt
 ```
