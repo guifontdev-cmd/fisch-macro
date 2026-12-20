@@ -16,10 +16,11 @@ Macro leve de pesca automática para **Roblox Fisch** feito em Python (`mss` + `
 
 | Sistema | Status | Observação |
 |---|---|---|
-| **Linux (X11)** | ✅ Suportado | Testado em XFCE/X11 (`800x600`). |
-| **Windows 10/11** | ✅ Suportado | Inclui ajuste automático de DPI scaling. |
-| **macOS** | ⚠️ Parcial | Requer permissões de *Screen Recording* e *Accessibility* para o terminal/Python. |
+| **Linux (X11)** | ✅ Testado | Testado na prática em XFCE/X11 (`800x600`). |
+| **Windows 10/11** | ⚠️ Não testado | Suporte teórico no código (inclui ajuste de DPI scaling), mas ainda não validado na prática. |
+| **macOS** | ⚠️ Não testado | Suporte teórico; requer permissões de *Screen Recording* e *Accessibility*. |
 | **Linux (Wayland)** | ❌ Limitado | Compositors Wayland bloqueiam captura/input global do `mss`/`pynput`; use uma sessão **X11/Xorg**. |
+
 
 ## Instalação
 
